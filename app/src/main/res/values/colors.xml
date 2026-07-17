@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="beige_40">#FF8A6D3B</color>
+    <color name="beige_90">#FFF3E5D0</color>
+    <color name="amber_40">#FFB6790A</color>
+    <color name="neutral_99">#FFFAF8F5</color>
+    <color name="neutral_10">#FF1F1B16</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

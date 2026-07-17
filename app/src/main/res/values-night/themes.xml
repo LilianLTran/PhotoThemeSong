@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.PhotoThemeSong" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/beige_90</item>
+        <item name="colorOnPrimary">@color/neutral_10</item>
+        <item name="colorPrimaryContainer">@color/beige_40</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/amber_40</item>
+        <item name="colorOnSecondary">@color/neutral_10</item>
+        <!-- Background / status bar. -->
+        <item name="android:statusBarColor">@color/neutral_10</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
